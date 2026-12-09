@@ -1,7 +1,7 @@
 
 # Pokemon Quiz
 # Created by Joseph Hinson on 12/9/26.
-#import winsound
+import winsound
 
 print ("########## Welcome to The Pokemon Quiz ##########")
 
@@ -32,10 +32,10 @@ for question in pQuestions:
 
     if guess == pAnswers[pQuestion_num]:
         print ("CORRECT!")
-        #winsound.Beep(1000, 500)
+        winsound.PlaySound("272321d9.wav", winsound.SND_FILENAME)
         pScore += 1
     else:
         print ("WRONG!")
         print ("The correct answer is: " + pAnswers[pQuestion_num])
-        #winsound.Beep(1000, 500)
+        winsound.PlaySound("31223320.wav", winsound.SND_FILENAME)
     pQuestion_num += 1
